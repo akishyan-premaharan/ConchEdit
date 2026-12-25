@@ -1,9 +1,0 @@
-{
-   "filepath" : {
-     "version no# (EX: 1.0)": {
-        "commit":"message",
-        "date":"YYYY/MM/DD H:M:S in military time",
-        "content":"file content"
-     }
-   }
-}
